@@ -102,4 +102,11 @@ header:hover {
     right: auto ;
     animation: hedgehogFloat 3s ease-in-out infinite;
     z-index: 1;
-}     
+}   
+.dashboard-page {
+    background-image:url(https://img.magnific.com/premium-photo/textured-dark-blue-background_882595-3906.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no repeat;
+    min-height:100vh;
+}  
