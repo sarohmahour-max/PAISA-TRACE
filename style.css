@@ -1,3 +1,4 @@
+/* page style of index.html*/
 body {
     background: 
     linear-gradient(rgba(152, 151, 224, 0.4),rgba(151, 217, 248, 0.4)),
@@ -20,7 +21,7 @@ header {
     font-family: 'Fredoka', sans-serif;
     position: relative;
     z-index: 1;
-    margin-top: 30px;
+    margin-top: 20px;
     transition: all 0.3s ease;
     
 }
@@ -103,10 +104,57 @@ header:hover {
     animation: hedgehogFloat 3s ease-in-out infinite;
     z-index: 1;
 }   
+/* page style of dashboard.html*/
 .dashboard-page {
     background-image:url(https://img.magnific.com/premium-photo/textured-dark-blue-background_882595-3906.jpg?semt=ais_hybrid&w=740&q=80);
     background-size: cover;
     background-position: center;
     background-repeat: no repeat;
-    min-height:100vh;
+    height:100vh;
+    overflow:hidden;
+    font-family: 'Poppins', sans-serif;
 }  
+.dashboard-header{
+    text-align:center; ;
+    color: #dbf1e1;
+    position: relative;
+    margin-top : -5%;   
+}
+/*page style of sidebar*/
+
+.sidebar{
+    width: 180px;
+    height: 100vh;
+    background-color: #0e0d31;
+    padding: 20px 20px;
+    border-right: 1px solid #0f0f13;
+    position: fixed;
+    top: 0;
+    left: 0;
+    
+}
+.sidebar h2{
+    color: #02a172;
+    font-size: 40px;
+    margin-left: 30px;
+
+}
+.sidebar  ul{
+    list-style: none;
+}
+.sidebar li {
+    margin-bottom: 50px;
+}
+.sidebar a{
+    display: block;
+    color:rgb(248, 244, 244);
+    text-decoration: none;
+    padding :16px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.sidebar a:hover{
+    background-color: #63879c;
+    color: #fff;
+
+}
