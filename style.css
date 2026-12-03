@@ -114,12 +114,22 @@ header:hover {
     overflow:hidden;
     font-family: 'Poppins', sans-serif;
 }  
-.dashboard-header{
+.dashboard-header  {
     text-align:center; ;
     color: #dbf1e1;
-    position: relative;
-    margin-top : -5%;   
-}
+    position: absolute;
+    top : 0;
+    left:650px;
+    font-size:30px;
+    margin:0;
+
+    }
+    .dashboard-header h1 {
+        margin :0;
+        padding:10px;
+        font-size:30px ;
+        
+    }
 /*page style of sidebar*/
 
 .sidebar{
@@ -131,6 +141,7 @@ header:hover {
     position: fixed;
     top: 0;
     left: 0;
+    z-index: 10;
     
 }
 .sidebar h2{
@@ -158,3 +169,22 @@ header:hover {
     color: #fff;
 
 }
+.main-content{
+    margin-left:200px;
+    padding:30px;
+    min-height:100vh;
+    box-sizing:border-box;
+    color:#aef0fa
+     
+}
+.welcome-section{
+    margin: 0;
+    
+    position:relative;
+    top: -20px;
+    
+    
+}
+
+
+
