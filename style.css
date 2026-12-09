@@ -185,6 +185,16 @@ header:hover {
     
     
 }
+.transaction-item  button:hover{
+    background-color: #4e034e;
+    color: #fff;
+    border: 1px solid #a107a1;
+    border-radius:12px;
+    padding :30px 40px;
+    
+    right:50%;
+
+}
 
 
 
