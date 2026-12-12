@@ -185,16 +185,48 @@ header:hover {
     
     
 }
-.transaction-item  button:hover{
-    background-color: #4e034e;
-    color: #fff;
-    border: 1px solid #a107a1;
-    border-radius:12px;
-    padding :30px 40px;
+/* page style of transaction.html*/
+.transaction-form{
     
-    right:50%;
-
+    color: #fff;
+    border: 1px solid #0e0449;
+    border-radius:12px;
+    padding :30px 50px;
+    display:flex;
+    flex-direction: column;
+    max-width: 800px;
+    
+    gap: 3px;
+    
+    transform: translateX(20%);
+}
+#transactionForm{
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 12px;
+    width: 100%;
+    align-items: center;
 }
 
+#transactionForm input,
+#transactionForm select,
+#transactionForm textarea{
+    width: 60%;
+    padding: 5px;
+    box-sizing:border-box;
+    background-color: #77719b;
+}
+.add-btn{
+    
+    background-color: #0e0449;
+    color: #fff;
+    border: 1px solid #06030f;
+    border-radius: 5px;
+    width: fit-content;
+    padding: 10px 20px;
+    margin-left:auto;
+    margin-right: auto;
+    margin-top :4px;
+}
 
 

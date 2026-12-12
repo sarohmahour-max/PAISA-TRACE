@@ -23,13 +23,13 @@ function displayTransaction() {
     });
 }
 // Add new transaction
-transactionForm.addEventListener("Add",
+transactionForm.addEventListener("submit",
     function(event){
         event.preventDefault();
         const type =document.getElementById("transactionType").value;
         const amount =Number(document.getElementById("amount").value);
         const category=document.getElementById("category").value;
-        const Date =Number(document.getElementById("Date").value);
+        const Date =document.getElementById("Date").value;
         const description =document.getElementById("description").value;
         const newTransaction ={
             type:type,

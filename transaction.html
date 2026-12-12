@@ -9,7 +9,7 @@
 </head>
 <body class ="dashboard-page">
     <!--side bar-->
-   <!-- <div class ="sidebar">
+    <div class ="sidebar">
     <h2>Menu</h2>
     <ul>
         <li><a href="dashboard.html">Dashboard</a></li>
@@ -17,15 +17,15 @@
         <li><a href="goals.html">Goals</a></li>
         <li><a href="settings.html">Settings</a></li>
         </ul>
-        </div>-->
-    
+        </div>
+<!--heading-->    
         <header class="dashboard-header">
-            <h1>Transactions</h1>
+            <h1>~Transactions~</h1> 
             
         </header>
-        <!--  Add transaction form -->
+        <!--  main content  -->
          <section class="transaction-form">
-            <h2>Add Transaction</h2>
+            <h2>+ Add Transaction</h2>
             <form id ="transactionForm">
                 <label for="transactionType"> Type</label>
                 <select id="transactionType" required>
@@ -47,8 +47,8 @@
                 <label for ="Date">Date</label>
                 <input type ="Date" id="Date" required>
                 <label for="description">Description</label>
-                <input type="text" id="description" placeholder="what was this transaction for ?">
-                <button type ="Add" > Add transaction</button>
+                <input type="text" id="description" placeholder="what was this transaction for ?" style="background-color: #666281; color: #fff;">
+                <button type ="submit"  class="add-btn"> Add transaction</button>
 
 
             </form>
@@ -61,18 +61,6 @@
                 <!--Transactions will be appear here-->
             </div>
         </section>
-
-
-
-
-
-        
-
-
-
-
-    
-    
 </body>
 <script src="transaction.js"></script>
 </html>
