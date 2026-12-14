@@ -3,6 +3,36 @@ const transactionContainer=document.getElementById("transactions");
 //get saved transactions
 
 let transactions = JSON.parse(localStorage.getItem("transactions"))||[];
+// different categories for income and expense 
+const transactionType =document.getElementById("transactionType");
+const category = document.getElementById("category");
+transactionType.addEventListener("change",function(){
+    category.innerHTML=`<option value="">Select category</option>`;
+    if(transactionType.value === "income") {
+        category.innerHTML +=`
+        <option value="Salary">Salary</option>
+        <option value="business">Business</option>
+        <option value="Freelancing">Freelancing</option>
+        <option value="Investment">Investment</option>
+        <option value="Pocket money">Pocket Money</option>
+        <option value="othrs income">Others</option>
+        `;
+    } else if (transactionType.value ==="expense") {
+        category.innerHTML +=`
+        <option value="Food">Food</option>
+        <option value="Shopping">Shopping</option>
+        <option value="Transport">Transport</option>
+        <option value="Education">Education</option>
+        <option value="Bills">Bills</option>
+        <option value="Medical">Medical</option>
+        <option value="Others expense">Others</option>`;
+
+
+
+    }
+});
+
+
 // DISPAY TRANSACTIONS
 function displayTransaction() {
     transactionContainer.innerHTML="";
