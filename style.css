@@ -276,3 +276,40 @@ header:hover {
 .transaction-item p{
         margin: 0;
 }
+/*your money summary*/
+.summary-container{
+    background: transparent;
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+
+}
+.summary-card {
+    margin-top:  -30px;
+    background-color: rgba(102,98,129,0.35);
+    border-radius:10px;
+    padding:5px;
+    width: 220px;
+    height: 100px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 50px;
+
+    
+}    
+.summary-card h3 {
+    color:#dbf1e1;
+    font-size:29px;
+    margin-bottom: 1px;
+}
+.summary-card h4{
+    color:#0e0d31;
+    font-size: 28px;
+    margin-top: 1px;
+}
+.summary-card h3,
+.summary-card h4{
+    margin:0;
+}

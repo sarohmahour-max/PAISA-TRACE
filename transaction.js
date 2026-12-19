@@ -31,8 +31,6 @@ transactionType.addEventListener("change",function(){
 
     }
 });
-
-
 // DISPAY TRANSACTIONS
 function displayTransaction() {
     transactionContainer.innerHTML="";
