@@ -313,3 +313,28 @@ header:hover {
 .summary-card h4{
     margin:0;
 }
+/*spending analysis pie chart styling*/
+.expense-analysis {
+    margin-top:10px;
+    padding:15px;
+    border-radius:15px;
+    background: rgba(102,98,129,0.35);
+    width: 500px;
+    margin-left: 525px;
+    height: 350px;
+
+
+}
+.expense-analysis h2{
+    color:#190646;
+    margin-bottom:25px;
+    font-size: 30px;
+    margin-left: 120px;
+    margin-top: 0px;
+}
+.chart-container {
+    width:300px;
+    height:300px;
+    margin:auto ;
+    
+}
