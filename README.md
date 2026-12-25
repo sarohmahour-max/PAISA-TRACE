@@ -25,7 +25,7 @@ This project is a little achievement for me .It reprsent an idea I've carried in
 * i integrated chart.js to display expense analysis in pie chart and compare income and expense using bar graph.
 * I test every function ,fixed layout issues, corrected javaScript errors and improve the design throughout the development.
 Since I was learning JavaScript while developing this project,that's why it take whole month but it's worth it, as it give practical experience with javascript.
-# Promlems i faced
+# Problems i faced
 
 
 * How to store user data?(use localStorage to save username and transaction records.)
