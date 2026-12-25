@@ -2,6 +2,12 @@ const nameForm=document.getElementById("nameForm");
 const saveName= document.getElementById("saveName");
 const username = document.getElementById("username");
 const nameInput =document.getElementById("nameInput");
+const savedName= localStorage.getItem("username");
+if(savedName) {
+    username.textContent=savedName;
+    nameForm.style.display="none";
+}
+
 
 saveName.addEventListener("click",function(){
 
@@ -13,7 +19,7 @@ saveName.addEventListener("click",function(){
 
         nameForm.style.display="none";
     }
-})
+});
 //MONEY SUMMARY
 
 //get saved transactions
@@ -109,3 +115,88 @@ if (expenseCanvas && typeof Chart !== "undefined"){
         }
     });
 }
+//income vs expense bar graph
+// create variable to store income and expwnse 
+let totalIncomeAmount = 0;
+let totalExpenseAmount = 0;
+//go through all saved transactions
+transactions.forEach(function(transaction){
+    // calculate total income
+    if (transaction.type === "income"){
+        totalIncomeAmount += Number(transaction.amount);
+
+    
+    }
+    else if (transaction.type ==="expense"){
+        totalExpenseAmount += Number(transaction.amount);
+    }
+}
+);
+// get the canvas element from html
+const comparisonCanvas = document.getElementById("incomeExpenseChart");
+// create the canvas element from bar graph
+if (comparisonCanvas && typeof Chart !== "undefined"){
+    console.log("bar graph started!");
+    new Chart(comparisonCanvas, {
+
+    //set graph type
+        type:"bar",
+
+    //graphdata
+        data:{
+
+        // name shown below the bars
+            labels:["Income","expense"
+        ],
+            datasets:[{
+
+            // amounts calculated from transactions 
+                 data :[
+                    totalIncomeAmount,
+                    totalExpenseAmount
+                ],
+            
+                backgroundColor :[
+                    "#62e498",
+                    "#eb5a5a"
+                ],
+                borderRadius:8,
+
+
+            }]
+        },
+
+    //customize graph appearence
+        options:{
+            responsive:true,
+            maintainAspectRatio:false,
+            plugins:{
+            //hide the default lagend
+                legend:{
+                    display:false
+                }
+            },
+
+        //customize graph axes
+            scales:{
+                x:{
+                    ticks:{
+                        color:"#080404"
+                    },
+                    grid:{
+                        display:false
+                    }
+                },
+                y:{
+                    beginAtZero:true,
+                    ticks:{
+                        color:"#0e0b0b"
+                    }
+                }
+            }
+        }
+    
+    });
+}
+
+

@@ -48,12 +48,23 @@
         <h3 id="totalIncome">$0</h3>
     </div>
     <div class="summary-card">
-        <h4> Total expense:<h4>
+        <h4> Total expense:</h4>
         <h3 id="totalExpense">$0</h3>   
         </div>
 
 </section>
 <hr>
+<!--charts section-->
+<div class="chart-row">
+
+<!--income vs expense bar graph-->
+<section class="income-expense-analysis">
+    <h2>Income vs Expense</h2>
+    <div class="comparison-chart">
+        <canvas id="incomeExpenseChart"></canvas>
+    </div>
+</section>
+
 <!-- spending analysis pie chart-->
 <section class="expense-analysis">
     <h2>Analysis Spending </h2>
@@ -61,7 +72,7 @@
         <canvas id="expenseChart"></canvas>
     </div>
 </section>
-
+</div>
 
 </main>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>

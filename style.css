@@ -110,8 +110,10 @@ header:hover {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    height:100vh;
-    overflow:hidden;
+    height:auto;
+    min-height: 100vh;
+    overflow-x:hidden;
+    overflow-y: auto;
     font-family: 'Poppins', sans-serif;
 }  
 .dashboard-header  {
@@ -314,27 +316,64 @@ header:hover {
     margin:0;
 }
 /*spending analysis pie chart styling*/
+.chart-row {
+    display:flex;
+    flex-direction: row;
+    gap:15px;
+    margin-top:15px;
+    width:100%;
+
+}
 .expense-analysis {
     margin-top:10px;
     padding:15px;
     border-radius:15px;
     background: rgba(102,98,129,0.35);
-    width: 500px;
-    margin-left: 525px;
-    height: 350px;
+    width: 50%;
+    margin:0;
+    height: 370px;
+    flex-shrink: 0;
+
 
 
 }
 .expense-analysis h2{
-    color:#190646;
-    margin-bottom:25px;
-    font-size: 30px;
+    color:#11042e;
+    
+    font-size: 35px;
     margin-left: 120px;
-    margin-top: 0px;
+    margin-top: 9px;
 }
 .chart-container {
     width:300px;
     height:300px;
     margin:auto ;
+    margin-top: 15px;
     
+}
+/*income vs expense bargraph styling*/
+
+
+.income-expense-analysis{
+    margin-top: 1px;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: rgba(102,98,129,0.35) ;
+    width:45%;
+    height:400px;
+    margin-left: 15px;
+    flex-shrink:0;
+    
+    box-sizing: border-box;
+}
+.income-expense-analysis h2{
+    color:#0f022c;
+    font-size:35px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+.comparison-chart{
+    width: 100%;
+    height:260px;
 }
