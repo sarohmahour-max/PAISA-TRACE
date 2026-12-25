@@ -5,7 +5,7 @@ const nameInput =document.getElementById("nameInput");
 const savedName= localStorage.getItem("username");
 if(savedName) {
     username.textContent=savedName;
-    nameForm.style.display="none";
+    nameForm.style.display="none"
 }
 
 

@@ -156,7 +156,7 @@ header:hover {
     list-style: none;
 }
 .sidebar li {
-    margin-bottom: 50px;
+    margin-bottom: 70px;
 }
 .sidebar a{
     display: block;
@@ -170,6 +170,19 @@ header:hover {
     background-color: #63879c;
     color: #fff;
 
+}
+.sidebar-sticker{
+    text-align:center;
+    margin:-35px;
+    
+}
+.sidebar-sticker img{
+    width:250px;
+    height:auto;
+    object-fit:contain;
+    margin-left:5px;
+
+    
 }
 .main-content{
     margin-left:200px;
@@ -278,6 +291,21 @@ header:hover {
 .transaction-item p{
         margin: 0;
 }
+.image1{
+    position: absolute;
+    top:90px;
+    right: 250px;
+    width: 10px;
+    text-align: center;
+    object-fit: contain;
+    height: auto;
+}
+.image1 img{
+    width: 400px;
+    border-radius: 10px;
+    }
+
+/*dashboard.html*/
 /*your money summary*/
 .summary-container{
     background: transparent;
@@ -331,7 +359,7 @@ header:hover {
     background: rgba(102,98,129,0.35);
     width: 50%;
     margin:0;
-    height: 370px;
+    height: 350px;
     flex-shrink: 0;
 
 
@@ -345,8 +373,8 @@ header:hover {
     margin-top: 9px;
 }
 .chart-container {
-    width:300px;
-    height:300px;
+    width: 250px;
+    height:250px;
     margin:auto ;
     margin-top: 15px;
     
@@ -360,7 +388,7 @@ header:hover {
     border-radius: 15px;
     background-color: rgba(102,98,129,0.35) ;
     width:45%;
-    height:400px;
+    height:380px;
     margin-left: 15px;
     flex-shrink:0;
     
